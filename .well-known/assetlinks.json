@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.web.planning_with_ai_e2f9c.twa",
+      "sha256_cert_fingerprints": [
+        "27:DC:37:A7:09:9E:FD:02:4A:36:73:BD:E1:6D:04:09:73:AE:C4:11:D9:01:22:4A:EB:A1:FB:24:59:29:C5:EC"
+      ]
+    }
+  }
+]
